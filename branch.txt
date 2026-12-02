@@ -1,0 +1,7 @@
+tasks
+to create a repository for a team project 
+TOOLS
+github, git
+Merge branches
+-*txt
+-pychache-
